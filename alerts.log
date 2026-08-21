@@ -1,0 +1,11 @@
+{"timestamp": "2026-08-20T04:42:12.206242", "type": "ARP_SPOOF", "details": "Someone claims to be router 172.17.76.1 but MAC is de:ad:be:ef:00:01 (expected 00:09:0f:09:14:1a)"}
+{"timestamp": "2026-08-20T04:48:35.421313", "type": "ARP_SPOOF", "details": "Someone claims to be router 172.17.76.1 but MAC is 3f:1d:a3:e1:15:db (expected 00:09:0f:09:14:1a)"}
+{"timestamp": "2026-08-20T04:53:20.170295", "type": "PORT_SCAN", "details": "172.17.76.6 hit 16 different ports in 10s \u2014 possible port scan"}
+{"timestamp": "2026-08-20T04:56:04.818771", "type": "ARP_SPOOF", "details": "Someone claims to be router 172.17.76.1 but MAC is de:ad:be:ef:00:01 (expected 00:09:0f:09:14:1a)"}
+{"timestamp": "2026-08-20T04:56:17.133505", "type": "PORT_SCAN", "details": "172.17.76.6 hit 16 different ports in 10s \u2014 possible port scan"}
+{"timestamp": "2026-08-21T02:06:12.477795", "type": "PORT_SCAN", "details": "172.17.76.103 hit 16 different ports in 10s \u2014 possible port scan"}
+{"timestamp": "2026-08-21T02:07:14.401462", "type": "PORT_SCAN", "details": "172.17.76.150 hit 16 different ports in 10s \u2014 possible port scan"}
+{"timestamp": "2026-08-21T02:09:05.009875", "type": "ARP_SPOOF", "details": "Someone claims to be router 172.17.76.1 but MAC is a9:ac:5f:29:2c:33 (expected 00:09:0f:09:14:1a)"}
+{"timestamp": "2026-08-21T02:09:50.501294", "type": "PORT_SCAN", "details": "172.17.76.128 hit 16 different ports in 10s \u2014 possible port scan"}
+{"timestamp": "2026-08-21T02:10:04.955247", "type": "ARP_SPOOF", "details": "Someone claims to be router 172.17.76.1 but MAC is 75:89:5d:0d:c0:82 (expected 00:09:0f:09:14:1a)"}
+{"timestamp": "2026-08-21T02:10:23.838709", "type": "ARP_SPOOF", "details": "Someone claims to be router 172.17.76.1 but MAC is 5b:7f:2b:ac:27:55 (expected 00:09:0f:09:14:1a)"}
